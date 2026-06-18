@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="calculator" aria-label="Calculator">
+      <div class="display" aria-live="polite">
+        <span id="display">0</span>
+      </div>
+
+      <div class="buttons">
+        <button class="btn btn-clear" type="button" data-action="clear">C</button>
+        <button class="btn btn-operator" type="button" data-value="/">÷</button>
+        <button class="btn btn-operator" type="button" data-value="*">×</button>
+        <button class="btn btn-operator" type="button" data-value="-">−</button>
+
+        <button class="btn" type="button" data-value="7">7</button>
+        <button class="btn" type="button" data-value="8">8</button>
+        <button class="btn" type="button" data-value="9">9</button>
+        <button class="btn btn-operator" type="button" data-value="+">+</button>
+
+        <button class="btn" type="button" data-value="4">4</button>
+        <button class="btn" type="button" data-value="5">5</button>
+        <button class="btn" type="button" data-value="6">6</button>
+        <button class="btn btn-equal" type="button" data-action="calculate">=</button>
+
+        <button class="btn" type="button" data-value="1">1</button>
+        <button class="btn" type="button" data-value="2">2</button>
+        <button class="btn" type="button" data-value="3">3</button>
+
+        <button class="btn btn-zero" type="button" data-value="0">0</button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
